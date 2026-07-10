@@ -1,4 +1,4 @@
-# MC504 – Pseudo device driver "Cofre de Segredos" (`/dev/cofre`)
+# MC504 – Pseudo device driver "Cofre de Segredos"
 
 Este repositório contém a implementação de um pseudo device driver de caractere para o kernel Linux, carregável como módulo, além do programa de teste utilizado para validação.
 
@@ -31,10 +31,7 @@ Compile o módulo (`cofre.ko`) e o programa de teste (`test_cofre`):
 ```bash
 make
 
-Execução
-
-Copie cofre.ko e test_cofre para dentro da máquina virtual e, já como root,
-execute:
+# copie cofre.ko e test_cofre para dentro da máquina virtual e, já como root, execute:
 
 # carrega o módulo (cria /dev/cofre)
 insmod cofre.ko
